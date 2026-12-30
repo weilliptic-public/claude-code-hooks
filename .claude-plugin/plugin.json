@@ -1,7 +1,7 @@
 {
   "name": "weilliptic-receipts",
-  "version": "0.5.3",
-  "description": "Audit AI code changes on Weilchain. Records every file edit as a blockchain receipt",
+  "version": "0.5.4",
+  "description": "Audit AI code changes on Weilchain. Records every file edit as a tamper-evident receipt",
   "author": {
     "name": "Weilliptic"
   },
